@@ -1,0 +1,148 @@
+.sbar {
+    height: 36px; 
+    flex:1;
+    padding-left: 10px;
+    box-shadow: inset 1px 2px 5px 
+    rgba(0, 0, 0, 0.15);
+    border-color: grey;
+    border-style: solid;
+    border-radius: 2px;
+    border-width: 1px;
+    width: 0;
+}
+sbar::placeholder{
+    font-family: Roboto,Arial;
+    font-size: 15px;
+}
+.header{
+    height:55px;
+    display:flex;
+    flex-direction: row;
+    justify-content: space-between;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 100;
+    background-color: white;
+
+    border-bottom-width:1px;
+    border-bottom-style: solid;
+    border-bottom-color: rgb(228,228,228);
+}
+.lsec{
+    display:flex;
+    align-items: center;
+}
+.msec{
+    display: flex;
+    flex:1;
+    margin-left: 70px;
+    margin-right: 35px;
+    max-width: 500px;
+    align-items: center;
+}
+.rsec{
+    display: flex;
+    align-items: center;
+    width:180px;
+    justify-content: space-between;
+    margin-right: 20px;
+    flex-shrink:0;
+}
+.ham{
+    height: 25px;
+    margin-left: 25px;
+    margin-right: 25px;
+    cursor: pointer;
+}
+.logo{
+    height:20px;
+    cursor: pointer;
+}
+.sicon{
+    height:25px;
+}
+.search{
+    height: 39px;
+    width: 66px;
+    background-color: rgb(240, 240, 240);
+    border-width: 1px;
+    border-style: solid;
+    border-color: rgb(192, 192, 192);
+    margin-left: -1px;
+    margin-right: 10px;
+}
+.search,.voice,.uploadcont,.appscont,.noti-div{
+    position: relative;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.search .tooltip ,
+.voice .tooltip,
+.uploadcont .tooltip,
+.appscont .tooltip,
+.noti-div .tooltip{
+    position: absolute;
+    background-color: grey;
+    color: white;
+    padding-top: 4px;
+    padding-bottom: 4px;
+    padding-left: 8px;
+    padding-right: 8px;
+    top: 45px;
+    font-size: 12px;
+    border-radius: 2px;
+    opacity: 0;
+    transition: opacity 0.15s;
+    pointer-events: none;
+    white-space: nowrap;
+}
+.search:hover .tooltip,
+.voice:hover .tooltip,
+.uploadcont:hover .tooltip,
+.appscont:hover .tooltip,
+.noti-div:hover .tooltip{
+    opacity: 1;
+}
+.vicon{
+    height:24px;
+}
+.voice{
+    flex-direction: column;
+    height: 39px;
+    width: 40px;
+    border: none;
+    border-radius: 20px;
+    background-color: rgb(245, 245, 245);
+    cursor: pointer;
+}
+.upload{
+    height: 25px;
+}
+.apps{
+    height: 25px;
+}
+.noti{
+    height: 25px;
+}
+.user{
+    height: 30px;
+    border-radius: 15px;
+}
+.ncount{
+    position: absolute;
+    top: -2px;
+    right: -2px;
+    background-color: rgb(205, 2, 2);
+    color: white;
+    border-radius: 50%;
+    font-family: Roboto,Arial;
+    font-size: 10px;
+    padding-left: 4px;
+    padding-right: 4px;
+    padding-top: 1px;
+    padding-bottom: 1px;
+}
